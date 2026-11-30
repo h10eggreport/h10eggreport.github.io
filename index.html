@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask H10 Hotels for its cage-free egg report</title>
+<meta name="description" content="Ask H10 Hotels to publish its cage-free egg progress report. #H10EggReport">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <div class="top">
+    <span class="kicker">#H10EggReport</span>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-en" aria-pressed="true">English</button>
+      <button type="button" id="btn-es" aria-pressed="false">Español</button>
+      <button type="button" id="btn-de" aria-pressed="false">Deutsch</button>
+    </div>
+  </div>
+
+  <!-- ENGLISH -->
+  <section id="intro-en">
+    <h1>Ask H10 Hotels for its cage-free egg report</h1>
+    <p class="sub">You paid for premium. Did your breakfast come with baggage?</p>
+    <p>In 2024, H10 Hotels promised that by the end of 2025, 100% of the eggs in all its hotels would be cage-free. The deadline has passed, and H10 still hasn't published a progress report.</p>
+    <ol class="steps">
+      <li>Add your name (optional).</li>
+      <li>Tap <strong>Send the email</strong>. Your email app opens with everything filled in.</li>
+      <li>Change anything you like, then send.</li>
+    </ol>
+  </section>
+
+  <!-- SPANISH -->
+  <section id="intro-es" lang="es" hidden>
+    <h1>Pide a H10 Hotels su informe sobre huevos libres de jaula</h1>
+    <p class="sub">Pagaste por calidad premium. ¿Tu desayuno venía con equipaje?</p>
+    <p>En 2024, H10 Hotels prometió que, a finales de 2025, el 100 % de los huevos de todos sus hoteles procedería de gallinas libres de jaula. El plazo ha vencido y H10 todavía no ha publicado ningún informe de progreso.</p>
+    <ol class="steps">
+      <li>Añade tu nombre (opcional).</li>
+      <li>Pulsa <strong>Enviar el correo</strong>. Se abrirá tu aplicación de correo con todo rellenado.</li>
+      <li>Cambia lo que quieras y envíalo.</li>
+    </ol>
+  </section>
+
+  <!-- GERMAN (email itself stays in English) -->
+  <section id="intro-de" lang="de" hidden>
+    <h1>Frag H10 Hotels nach seinem Käfigfrei-Bericht</h1>
+    <p class="sub">Du hast für Premium bezahlt. Kam dein Frühstück mit Ballast?</p>
+    <p>2024 hat H10 Hotels versprochen, bis Ende 2025 in allen Hotels zu 100 % Eier aus käfigfreier Haltung zu verwenden. Die Frist ist abgelaufen, und H10 hat noch immer keinen Fortschrittsbericht veröffentlicht.</p>
+    <ol class="steps">
+      <li>Gib deinen Namen ein (optional).</li>
+      <li>Tippe auf <strong>E-Mail senden</strong>. Deine Mail-App öffnet sich mit allem ausgefüllt.</li>
+      <li>Die E-Mail ist auf Englisch, damit sie bei H10 sicher verstanden wird. Ändere, was du möchtest, und sende sie ab.</li>
+    </ol>
+  </section>
+
+  <div class="card">
+    <div class="field">
+      <label for="name" id="name-label">Your name (optional)</label>
+      <input type="text" id="name" autocomplete="name" placeholder="e.g. Anna Schmidt">
+    </div>
+    <div class="meta"><strong id="to-label">To:</strong> <span id="to-addr"></span></div>
+    <div class="meta"><strong id="subj-label">Subject:</strong> <span id="subj"></span></div>
+    <pre id="body" aria-live="polite"></pre>
+
+    <div class="actions">
+      <a class="btn primary" id="mail" href="#">Send the email</a>
+      <div class="row">
+        <button type="button" class="btn secondary" id="copy-text">Copy email text</button>
+        <button type="button" class="btn secondary" id="copy-addr">Copy address</button>
+      </div>
+      <div class="status" id="status" role="status"></div>
+    </div>
+    <p class="note" id="fallback-note">Email app didn't open? Copy the addresses and the text, and paste them into a new email yourself.</p>
+  </div>
+
+  <p class="note" id="privacy">Nothing you type here is saved or sent anywhere. The email goes from your own account, and only if you press send.</p>
+
+  <footer id="footer-en">
+    A campaign by a former H10 guest. Not affiliated with H10 Hotels. Share with <span class="tag">#H10EggReport</span>.<br>
+    Source: <a href="https://igualdadanimal.org/noticia/2024/01/30/h10-hotels-se-compromete-contra-las-jaulas/">Igualdad Animal, H10 commitment (2024)</a>.
+  </footer>
+  <footer id="footer-de" lang="de" hidden>
+    Eine Kampagne einer ehemaligen H10-Gästin. Nicht mit H10 Hotels verbunden. Teilen mit <span class="tag">#H10EggReport</span>.<br>
+    Quelle: <a href="https://igualdadanimal.org/noticia/2024/01/30/h10-hotels-se-compromete-contra-las-jaulas/">Igualdad Animal, Zusage von H10 (2024)</a>.
+  </footer>
+  <footer id="footer-es" lang="es" hidden>
+    Una campaña de una antigua clienta de H10. Sin relación con H10 Hotels. Comparte con <span class="tag">#H10EggReport</span>.<br>
+    Fuente: <a href="https://igualdadanimal.org/noticia/2024/01/30/h10-hotels-se-compromete-contra-las-jaulas/">Igualdad Animal, compromiso de H10 (2024)</a>.
+  </footer>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
